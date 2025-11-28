@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-monteCarlo: "MonteCarlo", cursive;
+  --font-instruSerif: "Instrument Serif", serif;
+  --font-montez: "Montez", cursive;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-montserratAlt: "Montserrat Alternates", sans-serif;
+  --font-lucky: "Luckiest Guy", cursive;
+}
+
+* {
+  scroll-behavior: smooth;
+}
